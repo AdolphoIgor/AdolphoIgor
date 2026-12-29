@@ -53,5 +53,5 @@ The **Automated Continuous Training Framework (ACTF)** is an enterprise referenc
 * **Target Roles:** Principal AI Engineer, Staff MLOps Engineer, AI Systems Architect
 * **Engagement:** Full-time Remote (US / Canada / Global via W-8BEN or EOR) | Senior Enterprise Roles (Brazil)
 * **Timezone:** UTC-3 (Full daily overlap with US East Coast and Central working hours)
-* **LinkedIn:** [linkedin.com/in/adolpho-igor-benazzi-rodrigues-984a763a](https://www.linkedin.com/in/adolpho-igor-benazzi-rodrigues-984a763a/)
+* **LinkedIn:** [linkedin.com/in/adolpho-igor-benazzi-rodrigues](https://www.linkedin.com/in/adolpho-igor-benazzi-rodrigues/)
 * **Email:** adolpho.igor@gmail.com
