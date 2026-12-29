@@ -1,4 +1,4 @@
-# Adolpho Igor Benazzi Rodrigues, M.Sc.
+# Adolpho Igor Benazzi Rodrigues.
 ### AI Systems Architect & MLOps Engineer
 
 Senior AI Systems Architect and MLOps Engineer with a Master's Degree in Technology and over 27 years of hands-on systems engineering experience. Specialized in high-performance Python architectures (Cython, Numba, C/C++ native extensions, AsyncIO), distributed data processing, and enterprise Continuous Training (CT) / LLMOps frameworks for Small Language Models (SLMs).
